@@ -38,7 +38,7 @@ Total: **41,342** lines of code across **156** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 12,091 · **Forks**: 941 · **Open issues**: 12 · **Contributors**: 14
+- **Stars**: 12,101 · **Forks**: 943 · **Open issues**: 12 · **Contributors**: 14
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **41,342** lines of code across **156** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 1 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 0 | 1 | 0 | 1 | 0 | 0 |
-| 90d | 2026-08-31 | 0 | 1 | 0 | 1 | 0 | 0 |
-| last180d | 2026-06-02 | 8 | 4 | 0 | 4 | 0 | 0 |
-| 360d | 2025-12-04 | 8 | 21 | 0 | 12 | 0 | 0 |
-| last720d | 2024-12-09 | 8 | 21 | 0 | 12 | 0 | 77 |
+| 30d | 2026-10-31 | 0 | 1 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-01 | 0 | 1 | 0 | 1 | 0 | 4 |
+| 90d | 2026-09-01 | 0 | 1 | 0 | 1 | 0 | 4 |
+| last180d | 2026-06-03 | 8 | 4 | 0 | 4 | 0 | 20 |
+| 360d | 2025-12-05 | 8 | 21 | 0 | 12 | 0 | 53 |
+| last720d | 2024-12-10 | 8 | 21 | 0 | 12 | 0 | 77 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for fireworks-tech-graph lives in the [x-cmd/install](https://g
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:16:28Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:24:17Z._
